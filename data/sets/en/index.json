@@ -27,12 +27,12 @@
   {
     "set_code": "GD01",
     "set_name": "Newtype Rising",
-    "card_count": 257
+    "card_count": 259
   },
   {
     "set_code": "GD02",
     "set_name": "Dual Impact",
-    "card_count": 226
+    "card_count": 227
   },
   {
     "set_code": "GD03",
@@ -42,7 +42,7 @@
   {
     "set_code": "GD04",
     "set_name": "Phantom Aria",
-    "card_count": 210
+    "card_count": 211
   },
   {
     "set_code": "GD05",
@@ -62,7 +62,7 @@
   {
     "set_code": "RP",
     "set_name": "Promotion card",
-    "card_count": 68
+    "card_count": 78
   },
   {
     "set_code": "SC01",
