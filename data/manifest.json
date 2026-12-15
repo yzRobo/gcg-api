@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "dataset_version": "36-84edbf72ee4b2c0108507e25671a345cf691117a",
-  "source_commit": "84edbf72ee4b2c0108507e25671a345cf691117a",
-  "built_at": "2026-12-07T18:39:18.034Z",
+  "dataset_version": "37-a9e2b8f613c1035fbad302823305bc52d3afe3b7",
+  "source_commit": "a9e2b8f613c1035fbad302823305bc52d3afe3b7",
+  "built_at": "2026-12-15T00:45:18.894Z",
   "card_count": 2219,
   "set_count": 29,
   "ruling_count": 437,
