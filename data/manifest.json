@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "dataset_version": "37-a9e2b8f613c1035fbad302823305bc52d3afe3b7",
-  "source_commit": "a9e2b8f613c1035fbad302823305bc52d3afe3b7",
-  "built_at": "2026-12-15T00:45:18.894Z",
+  "dataset_version": "38-83d6658f907ce1b7896b0e59a57debd087faa271",
+  "source_commit": "83d6658f907ce1b7896b0e59a57debd087faa271",
+  "built_at": "2026-12-21T14:26:28.577Z",
   "card_count": 2219,
   "set_count": 29,
   "ruling_count": 437,
   "rules_faq_count": 119,
   "errata_count": 2,
-  "product_count": 54,
+  "product_count": 58,
   "files": {
     "bulk_ndjson": "data/cards.ndjson",
     "bulk_json": "data/cards.json",
