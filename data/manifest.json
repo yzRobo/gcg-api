@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "dataset_version": "38-83d6658f907ce1b7896b0e59a57debd087faa271",
-  "source_commit": "83d6658f907ce1b7896b0e59a57debd087faa271",
-  "built_at": "2026-12-21T14:26:28.577Z",
-  "card_count": 2219,
+  "dataset_version": "39-58d801efc0c30f2dc67119bb43d0d5ef374d77a7",
+  "source_commit": "58d801efc0c30f2dc67119bb43d0d5ef374d77a7",
+  "built_at": "2026-12-28T15:47:05.299Z",
+  "card_count": 2257,
   "set_count": 29,
   "ruling_count": 437,
   "rules_faq_count": 119,

@@ -21,38 +21,38 @@
   },
   {
     "set_code": "EXRP",
-    "set_name": "Other Product Card",
-    "card_count": 18
+    "set_name": "Promotion card",
+    "card_count": 22
   },
   {
     "set_code": "GD01",
     "set_name": "Newtype Rising",
-    "card_count": 259
+    "card_count": 261
   },
   {
     "set_code": "GD02",
     "set_name": "Dual Impact",
-    "card_count": 227
+    "card_count": 229
   },
   {
     "set_code": "GD03",
     "set_name": "Steel Requiem",
-    "card_count": 242
+    "card_count": 244
   },
   {
     "set_code": "GD04",
     "set_name": "Phantom Aria",
-    "card_count": 211
+    "card_count": 215
   },
   {
     "set_code": "GD05",
     "set_name": "Freedom Ascension",
-    "card_count": 216
+    "card_count": 219
   },
   {
     "set_code": "GD06",
     "set_name": "Stardust Trails",
-    "card_count": 191
+    "card_count": 197
   },
   {
     "set_code": "R",
@@ -62,7 +62,7 @@
   {
     "set_code": "RP",
     "set_name": "Promotion card",
-    "card_count": 78
+    "card_count": 93
   },
   {
     "set_code": "SC01",
